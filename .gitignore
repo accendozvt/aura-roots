@@ -1,0 +1,12 @@
+# Original high-res clinic photos (WebP versions in /webp/ are used by the site)
+assets/images/Clinic/*.jpg
+assets/images/Clinic/*.jpeg
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
