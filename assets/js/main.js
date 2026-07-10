@@ -81,14 +81,16 @@
         });
 
         // ========== ACTIVE NAV LINK ==========
+        // Extensionless URLs: normalize "roots.html", "roots", "./" and "/" to one key.
         var path = window.location.pathname;
-        var currentPath = path.split('/').pop() || 'index.html';
-        if (currentPath === '' || path === '/') currentPath = 'index.html';
+        var currentPath = (path.split('/').pop() || 'index').replace(/\.html$/, '');
+        if (currentPath === '') currentPath = 'index';
 
         document.querySelectorAll('.nav-links a, .drawer-nav a').forEach(function (link) {
             var linkPath = link.getAttribute('href');
             if (!linkPath) return;
-            linkPath = linkPath.split('/').pop();
+            linkPath = (linkPath.split('/').pop() || '').replace(/\.html$/, '').split('#')[0];
+            if (linkPath === '.' || linkPath === '') linkPath = 'index';
             if (linkPath === currentPath) link.classList.add('active');
         });
     });
