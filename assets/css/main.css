@@ -3,14 +3,34 @@
    Plain CSS conversion of the original Tailwind + custom styles.
    ============================================================ */
 
+/* ===== BRAND FONTS (from brand guide) ===== */
+/* Aurora — primary display font. Single face served for all weights
+   (300-800 range) so the decorative letterforms are never synthetically bolded. */
+@font-face {
+    font-family: 'Aurora';
+    src: url('../images/Aurora-gx4V6.woff') format('woff');
+    font-weight: 300 800;
+    font-style: normal;
+    font-display: swap;
+}
+/* Gotham — secondary/body font. Declared at 400 so 600/700 requests get
+   browser-emboldened strokes, approximating Gotham Medium per the brand guide. */
+@font-face {
+    font-family: 'Gotham';
+    src: url('../images/Gotham-Light.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* ===== RESET & BASE ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
-    /* Google Sans for body — Nunito is the closest hosted substitute; we load it below */
-    font-family: 'Google Sans', 'Nunito', 'Montserrat', -apple-system, sans-serif;
+    /* Gotham (brand secondary font) — Nunito remains the hosted fallback */
+    font-family: 'Gotham', 'Nunito', 'Montserrat', -apple-system, sans-serif;
     font-weight: 400;              /* lighter than before (was 600) */
     background-color: #FAFAF5;
     color: #2D3328;
@@ -30,7 +50,7 @@ blockquote { margin: 0; }
 /* Cormorant Garamond for all display headings — weight 600 (same as "The Aura Difference" cards) */
 .font-aurora,
 h1, h2, h3, h4 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Aurora', 'Cormorant Garamond', serif;
     font-weight: 600;
 }
 /* Keep body tags using the body font explicitly */
@@ -41,13 +61,13 @@ p { font-weight: 400; line-height: 1.78; }
 li { font-weight: 400; }
 
 /* ===== TYPOGRAPHY SCALE ===== */
-.t-h1  { font-size: clamp(2.2rem, 5vw, 3.5rem);   line-height: 1.1;  font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-.t-h2  { font-size: clamp(1.6rem, 3vw, 2.4rem);   line-height: 1.15; font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-.t-h2b { font-size: clamp(1.8rem, 4vw, 2.8rem);   line-height: 1.15; font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-.t-h2c { font-size: clamp(1.5rem, 3.5vw, 2.3rem); line-height: 1.25; font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-.t-h3  { font-size: 1.35rem; line-height: 1.2;    font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-.t-h3b { font-size: clamp(1.5rem, 3vw, 2.2rem);   line-height: 1.15; font-family: 'Cormorant Garamond', serif; font-weight: 600; }
-.t-q   { font-size: clamp(1.2rem, 2.5vw, 1.7rem); line-height: 1.45; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-style: italic; }
+.t-h1  { font-size: clamp(2.2rem, 5vw, 3.5rem);   line-height: 1.1;  font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 600; }
+.t-h2  { font-size: clamp(1.6rem, 3vw, 2.4rem);   line-height: 1.15; font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 600; }
+.t-h2b { font-size: clamp(1.8rem, 4vw, 2.8rem);   line-height: 1.15; font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 600; }
+.t-h2c { font-size: clamp(1.5rem, 3.5vw, 2.3rem); line-height: 1.25; font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 600; }
+.t-h3  { font-size: 1.35rem; line-height: 1.2;    font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 600; }
+.t-h3b { font-size: clamp(1.5rem, 3vw, 2.2rem);   line-height: 1.15; font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 600; }
+.t-q   { font-size: clamp(1.2rem, 2.5vw, 1.7rem); line-height: 1.45; font-family: 'Aurora', 'Cormorant Garamond', serif; font-weight: 400; font-style: italic; }
 
 /* Body text — Google Sans / Nunito, weight 400 */
 .t-body      { font-size: 0.88rem; line-height: 1.82; font-weight: 400; color: rgba(45,51,40,0.72); }
@@ -117,7 +137,7 @@ li { font-weight: 400; }
     gap: 2.5rem;
 }
 .nav-links a {
-    font-family: 'Nunito', 'Montserrat', sans-serif;
+    font-family: 'Gotham', 'Nunito', sans-serif;
     font-size: 0.7rem;
     font-weight: 600;
     text-transform: uppercase;
@@ -265,7 +285,7 @@ body.inner-page #aura-navbar .hamburger { color: #566b30; }
 }
 .drawer-nav { display: flex; flex-direction: column; }
 .drawer-nav a {
-    font-family: 'Nunito', 'Montserrat', sans-serif;
+    font-family: 'Gotham', 'Nunito', sans-serif;
     font-size: 0.75rem; font-weight: 700;
     text-transform: uppercase; letter-spacing: 0.15em;
     color: #2D3328; text-decoration: none;
@@ -314,7 +334,7 @@ body.inner-page #aura-navbar .hamburger { color: #566b30; }
 .footer-socials svg { width: 22px; height: 22px; fill: currentColor; }
 
 .footer-col h4 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Aurora', 'Cormorant Garamond', serif;
     font-size: 1.25rem; color: #f4c151; margin-bottom: 1.5rem;
     font-weight: 400;
 }
