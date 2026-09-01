@@ -10,9 +10,13 @@
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://auraroots.in/contact">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
     <meta name="theme-color" content="#566b30">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aura Roots &amp; Radiance">
@@ -135,7 +139,7 @@
         .info-card:hover { box-shadow: 0 8px 28px rgba(86,107,48,0.1); border-color: rgba(244,193,81,0.3); transform: translateY(-2px); }
         .info-icon { width: 3rem; height: 3rem; border-radius: 50%; background: linear-gradient(135deg, rgba(244,193,81,0.14), rgba(244,193,81,0.04)); border: 1px solid rgba(244,193,81,0.28); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; }
         .info-icon svg { width: 22px; height: 22px; fill: #f4c151; }
-        .info-card h3 { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: #566b30; margin-bottom: 0.5rem; }
+        .info-card h2 { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: #566b30; margin-bottom: 0.5rem; }
         .info-card p, .info-card a { font-size: 0.88rem; color: #1a2015; line-height: 1.6; font-weight: 500; }
         .info-card a { transition: color 0.3s ease; }
         .info-card a:hover { color: #566b30; }
@@ -262,6 +266,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 <body class="inner-page">
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<header>
 <nav id="aura-navbar" role="navigation" aria-label="Primary navigation">
     <div class="nav-inner">
         <a class="nav-logo-link" href="./" aria-label="Aura Roots &amp; Radiance home">
@@ -280,6 +285,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
         </button>
     </div>
 </nav>
+</header>
 
 <div id="aura-mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
     <div id="aura-drawer-backdrop" class="drawer-backdrop"></div>
@@ -331,25 +337,25 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 
                 <div class="info-card fade-up">
                     <div class="info-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg></div>
-                    <h3>Visit</h3>
+                    <h2>Visit</h2>
                     <p>1st floor Cherumadam Building,<br>West Fort, Mavelikara, Kerala 690101</p>
                 </div>
 
                 <div class="info-card fade-up">
                     <div class="info-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
-                    <h3>Call</h3>
+                    <h2>Call</h2>
                     <p><a href="tel:+919745507050">+91 97455 07050 / +91 80756 97564</a></p>
                 </div>
 
                 <div class="info-card fade-up">
                     <div class="info-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
-                    <h3>Email</h3>
+                    <h2>Email</h2>
                     <p><a href="mailto:info@auraroots.in">info@auraroots.in</a></p>
                 </div>
 
                 <div class="info-card fade-up">
                     <div class="info-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
-                    <h3>Hours</h3>
+                    <h2>Hours</h2>
                     <p>Mon–Sat: 10am – 6pm<br>Sun: 10am – 4pm</p>
                 </div>
 
@@ -521,7 +527,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
                 </div>
             </div>
             <div class="footer-col">
-                <h4>Explore</h4>
+                <h2>Explore</h2>
                 <ul>
                     <li><a href="about">About Us</a></li>
                     <li><a href="roots">Ayurveda Treatments</a></li>
@@ -531,7 +537,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Visit Us</h4>
+                <h2>Visit Us</h2>
                 <ul class="footer-contact">
                     <li>
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
@@ -548,7 +554,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Stay Radiant</h4>
+                <h2>Stay Radiant</h2>
                 <p class="footer-tag" style="margin-bottom:1rem;">Subscribe for wellness tips and seasonal offers.</p>
                 <form class="newsletter-form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed';">
                     <label for="footer-newsletter" style="position:absolute;left:-9999px;">Email</label>

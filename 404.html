@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Page Not Found | Aura Roots &amp; Radiance</title>
+    <meta name="description" content="The page you are looking for is not here. Browse our Ayurveda and cosmetology treatments, or get in touch with the Aura Roots &amp; Radiance clinic in Mavelikkara.">
+    <meta name="robots" content="noindex, follow">
+
+    <meta name="theme-color" content="#566b30">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        .nf { padding: 11rem 1.5rem 6rem; text-align: center; position: relative; overflow: hidden; min-height: 62vh; }
+        .nf::before { content: ''; position: absolute; top: -6rem; right: -6rem; width: 24rem; height: 24rem;
+            border-radius: 50%; filter: blur(90px); background: rgba(244,193,81,0.09); pointer-events: none; }
+        .nf::after { content: ''; position: absolute; bottom: -4rem; left: -5rem; width: 20rem; height: 20rem;
+            border-radius: 50%; filter: blur(80px); background: rgba(86,107,48,0.07); pointer-events: none; }
+        .nf-inner { max-width: 620px; margin: 0 auto; position: relative; z-index: 1; }
+        .nf-code { font-family: 'Aurora', 'Cormorant Garamond', serif; font-size: clamp(4.5rem, 14vw, 8rem);
+            line-height: 1; color: #566b30; opacity: 0.22; font-weight: 700; margin-bottom: -0.5rem; }
+        .nf h1 { font-family: 'Aurora', 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 4.5vw, 2.8rem);
+            color: #1a2015; line-height: 1.15; margin-bottom: 1rem; font-weight: 600; }
+        .nf h1 em { color: #566b30; font-style: italic; }
+        .nf p { font-size: 0.95rem; color: rgba(45,51,40,0.76); line-height: 1.85; margin: 0 auto 2.25rem; max-width: 460px; }
+        .nf-links { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
+        .nf-links a { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.16em;
+            padding: 0.8rem 1.5rem; border-radius: 9999px; transition: all 0.25s ease; }
+        .nf-links a.solid { background: #566b30; color: #fff; box-shadow: 0 4px 14px rgba(86,107,48,0.28); }
+        .nf-links a.solid:hover { background: #3e4d22; transform: translateY(-1px); }
+        .nf-links a.ghost { border: 1px solid rgba(86,107,48,0.35); color: #4a5c2a; }
+        .nf-links a.ghost:hover { border-color: #566b30; background: rgba(86,107,48,0.06); }
+    </style>
+<style id="aura-nav-css">
+/* NAV — inline override */
+#aura-navbar { position:fixed; top:0; left:0; right:0; z-index:9999; width:100%; padding:0.8rem 0; background:rgba(255,255,255,0.55); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,0.25); transition:background 0.3s,padding 0.3s,box-shadow 0.3s; }
+#aura-navbar .nav-inner { max-width:1280px; margin:0 auto; padding:0 2rem; display:flex; align-items:center; justify-content:space-between; }
+.nav-logo-link { display:flex; align-items:center; }
+.nav-logo { height:4rem; width:auto; display:block; transition:height 0.3s; }
+
+/* Links: visible on desktop, hidden on mobile */
+.nav-links { display:flex; align-items:center; gap:2.5rem; list-style:none; margin:0; padding:0; }
+.nav-links a { font-family:'Gotham','Nunito',sans-serif; font-size:0.7rem; font-weight:600; text-transform:uppercase; letter-spacing:0.18em; color:#2D3328; text-decoration:none; white-space:nowrap; transition:color 0.25s; }
+.nav-links a:hover { color:#566b30; }
+.nav-links a.btn-book-nav { background:#566b30; color:#fff; padding:0.6rem 1.35rem; border-radius:9999px; font-size:0.6rem; font-weight:700; letter-spacing:0.15em; box-shadow:0 4px 14px rgba(86,107,48,0.28); }
+.nav-links a.btn-book-nav:hover { background:#3e4d22; color:#fff; }
+
+/* Hamburger: hidden by default everywhere */
+.hamburger { display:none; background:transparent; border:none; cursor:pointer; padding:0.35rem; color:#2D3328; line-height:1; }
+.hamburger svg { width:26px; height:26px; display:block; }
+
+/* ── MOBILE (<768px) ── */
+@media (max-width:767px) {
+    .nav-links { display:none; }
+    /* DEFAULT: hamburger hidden, logo centered */
+    #aura-navbar .nav-inner { justify-content:center; }
+    .hamburger { display:none; }
+    /* SCROLLED: hamburger shows, layout switches to space-between */
+    #aura-navbar.nav-scrolled .nav-inner { justify-content:space-between; }
+    #aura-navbar.nav-scrolled .hamburger { display:flex; align-items:center; justify-content:center; }
+}
+
+/* ── DESKTOP (≥768px) ── */
+@media (min-width:768px) {
+    .nav-links { display:flex; }
+    .hamburger { display:none; }
+}
+
+/* ── HOMEPAGE DEFAULT: fully transparent ── */
+body:not(.inner-page) #aura-navbar:not(.nav-scrolled) { background:transparent; backdrop-filter:none; -webkit-backdrop-filter:none; border-bottom:none; box-shadow:none; }
+
+/* ── SCROLLED state ── */
+#aura-navbar.nav-scrolled { background:rgba(255,255,255,0.97); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 2px 18px rgba(0,0,0,0.08); border-bottom:1px solid rgba(86,107,48,0.1); padding:0.3rem 0; }
+#aura-navbar.nav-scrolled .nav-logo { height:2.8rem; }
+
+/* ── INNER PAGES: always solid ── */
+body.inner-page #aura-navbar { background:rgba(255,255,255,0.97); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 2px 18px rgba(0,0,0,0.08); border-bottom:1px solid rgba(86,107,48,0.1); padding:0.3rem 0; }
+body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
+/* Inner pages mobile: always show hamburger */
+@media (max-width:767px) {
+    body.inner-page #aura-navbar .nav-inner { justify-content:space-between; }
+    body.inner-page .hamburger { display:flex; align-items:center; justify-content:center; }
+}
+
+/* Drawer */
+.mobile-drawer { display:none; position:fixed; inset:0; z-index:99999; }
+.mobile-drawer.open { display:block; }
+.drawer-backdrop { position:absolute; inset:0; background:rgba(0,0,0,0.45); backdrop-filter:blur(3px); }
+.drawer-panel { position:absolute; top:0; right:0; width:78%; max-width:300px; height:100%; background:#FAFAF5; display:flex; flex-direction:column; padding:2rem 1.5rem; box-shadow:-4px 0 32px rgba(0,0,0,0.18); transform:translateX(100%); transition:transform 0.3s; }
+.mobile-drawer.open .drawer-panel { transform:translateX(0); }
+.drawer-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:2.5rem; }
+.drawer-close { background:transparent; border:none; cursor:pointer; color:#566b30; }
+.drawer-nav { display:flex; flex-direction:column; }
+.drawer-nav a { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; color:#2D3328; padding:1rem 0; border-bottom:1px solid rgba(86,107,48,0.1); text-decoration:none; }
+.drawer-cta { margin-top:2rem; display:block; text-align:center; background:#566b30; color:white; padding:0.85rem 1.5rem; border-radius:9999px; font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; box-shadow:0 4px 15px rgba(86,107,48,0.25); text-decoration:none; }
+</style>
+</head>
+<body class="inner-page">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+<nav id="aura-navbar" role="navigation" aria-label="Primary navigation">
+    <div class="nav-inner">
+        <a class="nav-logo-link" href="./" aria-label="Aura Roots &amp; Radiance home">
+            <img class="nav-logo" src="/assets/images/logo-header.svg" alt="Aura Roots &amp; Radiance">
+        </a>
+        <ul class="nav-links" role="list">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/roots">Roots</a></li>
+            <li><a href="/radiance">Radiance</a></li>
+            <li><a href="/medifacial">Medifacial</a></li>
+            <li><a href="/contact" class="btn-book-nav">Book Consultation</a></li>
+        </ul>
+        <button id="aura-hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="aura-mobile-drawer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </button>
+    </div>
+</nav>
+</header>
+
+<div id="aura-mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
+    <div id="aura-drawer-backdrop" class="drawer-backdrop"></div>
+    <div class="drawer-panel">
+        <div class="drawer-header">
+            <img src="/assets/images/logo-main.svg" alt="Aura logo" width="44" height="54">
+            <button id="aura-drawer-close" class="drawer-close" aria-label="Close menu">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </button>
+        </div>
+        <nav class="drawer-nav" aria-label="Mobile navigation">
+            <a href="/about">About Us</a>
+            <a href="/roots">Roots</a>
+            <a href="/radiance">Radiance</a>
+            <a href="/medifacial">Medifacial</a>
+            <a href="/contact">Contact</a>
+        </nav>
+        <a href="/contact" class="drawer-cta">Book Consultation</a>
+    </div>
+</div>
+
+    <main id="main">
+        <section class="nf">
+            <div class="nf-inner">
+                <p class="nf-code" aria-hidden="true">404</p>
+                <h1>This Page Has <em>Wandered Off</em></h1>
+                <p>The page you were looking for is not here &mdash; it may have moved, or the link may be out of date. Everything else is exactly where you left it.</p>
+                <div class="nf-links">
+                    <a href="/" class="solid">Back to Home</a>
+                    <a href="/roots" class="ghost">Ayurveda Treatments</a>
+                    <a href="/radiance" class="ghost">Cosmetology</a>
+                    <a href="/contact" class="ghost">Book a Consultation</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img class="footer-logo" src="/assets/images/logo-main.svg" alt="Aura Roots &amp; Radiance" width="120" height="148">
+                <p class="footer-tag">A sanctuary where beauty is enriched from the inside out. Reconnect with your essence through Integrative Ayurveda &amp; Advanced Aesthetics.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/aura_roots_and_radiance/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/aurarootsandradiance/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://wa.me/919745507050" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/roots">Ayurveda Treatments</a></li>
+                    <li><a href="/radiance">Cosmetology Services</a></li>
+                    <li><a href="/medifacial">Medifacials &amp; Skin Rituals</a></li>
+                    <li><a href="/contact">Book Consultation</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2>Visit Us</h2>
+                <ul class="footer-contact">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+                        <span>1st floor Cherumadam Building,<br>West Fort, Mavelikara, Kerala 690101</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <a href="tel:+919745507050">+91 97455 07050 / +91 80756 97564</a>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <a href="mailto:info@auraroots.in">info@auraroots.in</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2>Stay Radiant</h2>
+                <p class="footer-tag" style="margin-bottom:1rem;">Subscribe for wellness tips and seasonal offers.</p>
+                <form class="newsletter-form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed';">
+                    <label for="footer-newsletter" style="position:absolute;left:-9999px;">Email</label>
+                    <input id="footer-newsletter" type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="aura-year">2026</span> Aura Roots &amp; Radiance. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="/privacy-policy">Privacy Policy</a>
+                <a href="/terms-of-use">Terms of Use</a>
+                <a href="sitemap.xml">Sitemap</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>(function(){var y=document.getElementById("aura-year");if(y)y.textContent=new Date().getFullYear();})();</script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

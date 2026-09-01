@@ -10,9 +10,13 @@
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://auraroots.in/gallery">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
     <meta name="theme-color" content="#566b30">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aura Roots &amp; Radiance">
@@ -160,6 +164,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 <body class="inner-page">
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<header>
 <nav id="aura-navbar" role="navigation" aria-label="Primary navigation">
     <div class="nav-inner">
         <a class="nav-logo-link" href="./" aria-label="Aura Roots &amp; Radiance home">
@@ -178,6 +183,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
         </button>
     </div>
 </nav>
+</header>
 
 <div id="aura-mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
     <div id="aura-drawer-backdrop" class="drawer-backdrop"></div>
@@ -464,7 +470,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
                 </div>
             </div>
             <div class="footer-col">
-                <h4>Explore</h4>
+                <h2>Explore</h2>
                 <ul>
                     <li><a href="about">About Us</a></li>
                     <li><a href="roots">Ayurveda Treatments</a></li>
@@ -475,7 +481,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Visit Us</h4>
+                <h2>Visit Us</h2>
                 <ul class="footer-contact">
                     <li>
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
@@ -492,7 +498,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Stay Radiant</h4>
+                <h2>Stay Radiant</h2>
                 <p class="footer-tag" style="margin-bottom:1rem;">Subscribe for wellness tips and seasonal offers.</p>
                 <form class="newsletter-form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed';">
                     <label for="footer-newsletter" style="position:absolute;left:-9999px;">Email</label>

@@ -333,7 +333,7 @@ body.inner-page #aura-navbar .hamburger { color: #566b30; }
 .footer-socials a:hover { color: #f4c151; }
 .footer-socials svg { width: 22px; height: 22px; fill: currentColor; }
 
-.footer-col h4 {
+.footer-col h2 {
     font-family: 'Aurora', 'Cormorant Garamond', serif;
     font-size: 1.25rem; color: #f4c151; margin-bottom: 1.5rem;
     font-weight: 400;
