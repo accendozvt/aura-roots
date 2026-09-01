@@ -8,8 +8,8 @@
    (300-800 range) so the decorative letterforms are never synthetically bolded. */
 @font-face {
     font-family: 'Aurora';
-    src: url('../fonts/Aurora-gx4V6.woff2') format('woff2'),
-         url('../fonts/Aurora-gx4V6.woff') format('woff');
+    src: url('../fonts/Aurora-subset.woff2') format('woff2'),
+         url('../fonts/Aurora-gx4V6.woff2') format('woff2');
     font-weight: 300 800;
     font-style: normal;
     font-display: swap;
@@ -18,7 +18,8 @@
    browser-emboldened strokes, approximating Gotham Medium per the brand guide. */
 @font-face {
     font-family: 'Gotham';
-    src: url('../fonts/Gotham-Light.woff2') format('woff2');
+    src: url('../fonts/Gotham-subset.woff2') format('woff2'),
+         url('../fonts/Gotham-Light.woff2') format('woff2');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
