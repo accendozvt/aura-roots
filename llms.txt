@@ -1,39 +1,64 @@
 # Aura Roots & Radiance
 
-> Integrative wellness clinic in Mavelikkara, Kerala, India. We combine authentic Kerala Ayurveda with advanced aesthetic cosmetology — every treatment personalized to your Prakriti (constitution).
+> Integrative wellness clinic in Mavelikkara, Kerala — authentic Ayurveda and advanced cosmetology under one roof, personalised to your Prakriti.
 
-Aura Roots & Radiance is a single-location clinic where Ayurvedic physicians and aesthetic dermatologists collaborate on integrated care plans. Services span two pillars: "Roots" (classical Kerala Ayurveda — Abhyangam, Shirodhara, Dhara, Kizhi therapies, Nasyam, steam therapy) and "Radiance" (clinical cosmetology — laser, PRP, chemical peels, microneedling, medifacials).
+Aura Roots & Radiance is a single-location clinic in Mavelikkara, Kerala, where Ayurvedic physicians and aesthetic dermatologists work as one care team rather than in separate silos. Every patient begins with a Prakriti (constitution) assessment, and that reading shapes the protocol that follows — so a chemical peel prescribed for a Pitta constitution is formulated differently from one for Kapha. The clinic operates two complementary pillars: "Roots" for classical Kerala Ayurvedic therapy and "Radiance" for clinical cosmetology and medifacials. It serves patients across the Alappuzha district and central Travancore region.
 
-- **Location:** 1st Floor Cherumadam Building, West Fort, Mavelikara, Kerala, India — 690101
-- **Contact:** info@auraroots.in | +91 97455 07050 / +91 80756 97564
-- **Hours:** Mon–Sat 10:00–18:00
-- **Book:** https://auraroots.in/contact
+## Pages
+- [Aura Roots & Radiance — Ayurveda & Skin Clinic Kerala](https://auraroots.in/): Overview of the clinic's two pillars, signature treatments, current offers and the four-step care process.
+- [About Aura Roots & Radiance](https://auraroots.in/about): Origin story, the integrated care-team model, and the Prakriti-first philosophy behind every protocol.
+- [Ayurveda Treatments in Mavelikkara](https://auraroots.in/roots): Full catalogue of classical Kerala therapies with indications, plus limited-period Ayurveda offers.
+- [Advanced Cosmetology & Skin Treatments](https://auraroots.in/radiance): Regenerative, laser, peel and pigmentation treatments, plus limited-period cosmetology offers.
+- [Medifacials & Ayurvedic Facials](https://auraroots.in/medifacial): Clinical medifacials and herb-based Ayurvedic facials, matched to skin type and dosha.
+- [Clinic Gallery](https://auraroots.in/gallery): Photographs of the clinic exterior, interior, treatment rooms and consultation spaces.
+- [Book a Consultation](https://auraroots.in/contact): Booking enquiry form, clinic hours, phone numbers, address and directions.
+- [Privacy Policy](https://auraroots.in/privacy-policy): How personal and health data is collected, used and protected under India's DPDP Act 2023.
+- [Terms of Use](https://auraroots.in/terms-of-use): Website and clinical service terms, booking conditions and medical disclaimers.
 
-## Core Pages
+## Services
 
-- [Home](https://auraroots.in/): Overview of our two pillars and philosophy.
-- [About Us](https://auraroots.in/about): Origin story, team of physicians, and what sets Aura apart.
-- [Roots — Ayurveda Treatments](https://auraroots.in/roots): Full body, head/scalp, and Kizhi therapies — detailed descriptions, indications, and current offers.
-- [Radiance — Advanced Cosmetology](https://auraroots.in/radiance): Regenerative therapies (PRP, GFC, Exosome), peels, laser treatments, microneedling, pigmentation protocols, and current offers.
-- [Medifacials & Skin Rituals](https://auraroots.in/medifacial): Medical-grade facials (Hydra, Oxygeno, Meso) and Ayurvedic facials (Prakrithi Glow, Kumkumadi, Manjishta, Thriphala, Chandana).
-- [Gallery](https://auraroots.in/gallery): Clinic exterior, interior, and treatment photos.
-- [Contact & Booking](https://auraroots.in/contact): Consultation form, clinic hours, directions.
+### Ayurveda (Roots)
+- Full Body Abhyangam: Rhythmic full-body massage with warm, dosha-specific herbalised oils.
+- Abhyangam (Local): The same warm-oil technique focused on one region — back, neck, shoulders or limbs.
+- Full Body Dhara: Warm medicated oils, milk or buttermilk poured over the whole body in a steady stream.
+- Dhara (Local): Continuous warm medicated liquid poured over one targeted area.
+- Shirodhara: Continuous stream of warm medicated oil poured onto the forehead to settle the nervous system.
+- Shiro Abhyangam: Focused warm-oil massage of head, scalp, neck and shoulders.
+- Udwarthanam: Deep-tissue massage using dry or oil-mixed herbal powders.
+- Steam Therapy (Swedana): Herbal steam that opens the channels and flushes released toxins.
+- Thalapothichil: Thick medicated herbal paste applied densely over the scalp.
+- Nasyam: Medicated oils, powders or herbal juices administered through the nostrils.
+- Kizhi therapies — Ilakizhi, Podikizhi, Narangakizhi, Njavarakizhi: Heated herbal boluses for pain, inflammation and deep nourishment.
 
-## Key Services
+### Cosmetology (Radiance)
+- PRP and GFC (face and hair): Your own platelet and growth-factor concentrates for hair regrowth and skin repair.
+- Exosome therapy (hair): Cell-free regenerative treatment for thinning hair and alopecia.
+- Chemical Peel and Dandruff Peel: Clinically calibrated acid formulations for skin resurfacing and scalp exfoliation.
+- Laser Hair Reduction: Diode laser, safe across skin tones.
+- Laser Toning and Tattoo Removal: Q-Switch Nd:YAG for pigmentation, pore refinement and ink clearance.
+- RF Skin Tightening: Radiofrequency collagen stimulation for firmness.
+- Acne and Acne Scar Treatment: Multi-modality control of active acne and scar revision.
+- Microneedling and Microdermabrasion: Collagen induction and mechanical exfoliation.
+- LED Light Therapy and Dermaplaning: Photobiomodulation and manual exfoliation.
+- Skin Tag Removal, Freckle, Melasma and Hyperpigmentation Treatment: Targeted pigment and lesion protocols.
 
-- **Ayurveda wellness:** Full body & local Abhyangam, full body & local Dhara, Shirodhara, Shiro Abhyangam, Udwarthanam, steam therapy, Thalapothichil, Nasyam, Kizhi therapies (Ilakizhi, Podikizhi, Narangakizhi, Njavarakizhi).
-- **Laser Hair Reduction:** diode laser, all skin types.
-- **PRP / GFC / Exosome therapy:** for hair regrowth and facial rejuvenation.
-- **Cosmetology:** chemical peels, dandruff peel, melasma & pigmentation treatment, dermaplaning, microdermabrasion, RF skin tightening, acne & acne scar treatment, laser toning, tattoo removal, LED light therapy, skin tag & freckle treatment.
-- **Medifacials:** Hydra Facial, Oxygeno Facial, Meso Facial.
-- **Ayurvedic facials:** Prakrithi Glow, Kumkumadi Radiance, Manjishta Detox, Thriphala Rejuvenation, Chandana Cooling.
+### Medifacials & Ayurvedic Facials
+- Hydra Facial: Vortex-based cleanse, exfoliate, extract and hydrate in one session.
+- Oxygeno Facial: Three-step oxygen infusion for dull, city-weary skin.
+- Meso Facial: Vitamins, hyaluronic acid and peptides infused into the mesoderm layer.
+- Prakrithi Glow Facial: Dermatologist-supervised, customised to your dosha profile.
+- Kumkumadi Radiance, Manjishta Detox, Thriphala Rejuvenation, Chandana Cooling: Classical herb-based Ayurvedic facials.
 
 ## Current Offers
+- Ayurveda: Dandruff Treatment ₹1,500 (from ₹2,500) · Ayurvedic Hair Spa ₹1,500 (from ₹2,500) · One Day Rejuvenation ₹4,500 (from ₹5,500) · Ayurvedic Facial ₹1,500 (from ₹2,500).
+- Cosmetology: Carbon Peel ₹3,000 (from ₹4,000) · Dandruff Peel ₹3,500 (from ₹5,000) · Hydra Facial ₹3,500 (from ₹4,500) · PRP + Microneedling, face ₹4,000 (from ₹5,000).
+- A free AI face analysis is included with every cosmetology treatment.
 
-- Ayurveda: Dandruff Treatment ₹1,500 · Ayurvedic Hair Spa ₹1,500 · One Day Rejuvenation ₹4,500 · Ayurvedic Facial ₹1,500.
-- Cosmetology: Carbon Peel ₹3,000 · Dandruff Peel ₹3,500 · Hydra Facial ₹3,500 · PRP + Microneedling (Face) ₹4,000 — free AI face analysis with every cosmetology treatment.
-
-## Legal
-
-- [Privacy Policy](https://auraroots.in/privacy-policy) — DPDP Act 2023 compliant.
-- [Terms of Use](https://auraroots.in/terms-of-use) — service and website terms.
+## Contact
+- Website: https://auraroots.in
+- Email: info@auraroots.in
+- Phone: +91 97455 07050 / +91 80756 97564
+- Address: 1st Floor, Cherumadam Building, West Fort, Mavelikara, Kerala 690101, India
+- Hours: Monday to Saturday, 10:00–18:00
+- Instagram: https://www.instagram.com/aura_roots_and_radiance/
+- Facebook: https://www.facebook.com/aurarootsandradiance/
