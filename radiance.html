@@ -45,42 +45,243 @@
     <link rel="stylesheet" href="assets/css/main.css">
 
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://auraroots.in/" },
-            { "@type": "ListItem", "position": 2, "name": "Radiance , Advanced Cosmetology", "item": "https://auraroots.in/radiance" }
-        ]
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Advanced Cosmetology Treatments at Aura",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "item": { "@type": "MedicalProcedure", "name": "PRP (Face & Hair)" }},
-            { "@type": "ListItem", "position": 2, "item": { "@type": "MedicalProcedure", "name": "GFC (Face & Hair)" }},
-            { "@type": "ListItem", "position": 3, "item": { "@type": "MedicalProcedure", "name": "Exosome Therapy (Hair)" }},
-            { "@type": "ListItem", "position": 4, "item": { "@type": "MedicalProcedure", "name": "Chemical Peel" }},
-            { "@type": "ListItem", "position": 5, "item": { "@type": "MedicalProcedure", "name": "Dandruff Peel" }},
-            { "@type": "ListItem", "position": 6, "item": { "@type": "MedicalProcedure", "name": "Laser Hair Reduction (Diode Laser)" }},
-            { "@type": "ListItem", "position": 7, "item": { "@type": "MedicalProcedure", "name": "Acne & Acne Scars Treatment" }},
-            { "@type": "ListItem", "position": 8, "item": { "@type": "MedicalProcedure", "name": "RF Skin Tightening" }},
-            { "@type": "ListItem", "position": 9, "item": { "@type": "MedicalProcedure", "name": "Laser Toning" }},
-            { "@type": "ListItem", "position": 10, "item": { "@type": "MedicalProcedure", "name": "Tattoo Removal" }},
-            { "@type": "ListItem", "position": 11, "item": { "@type": "MedicalProcedure", "name": "Microneedling" }},
-            { "@type": "ListItem", "position": 12, "item": { "@type": "MedicalProcedure", "name": "Microdermabrasion" }},
-            { "@type": "ListItem", "position": 13, "item": { "@type": "MedicalProcedure", "name": "LED Light Therapy" }},
-            { "@type": "ListItem", "position": 14, "item": { "@type": "MedicalProcedure", "name": "Dermaplaning" }},
-            { "@type": "ListItem", "position": 15, "item": { "@type": "MedicalProcedure", "name": "Skin Tag Removal (RF Cautery)" }},
-            { "@type": "ListItem", "position": 16, "item": { "@type": "MedicalProcedure", "name": "Freckle Treatment" }},
-            { "@type": "ListItem", "position": 17, "item": { "@type": "MedicalProcedure", "name": "Melasma Treatment" }},
-            { "@type": "ListItem", "position": 18, "item": { "@type": "MedicalProcedure", "name": "Hyperpigmentation Treatment" }}
-        ]
-    }
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebSite",
+            "@id": "https://auraroots.in/#website",
+            "url": "https://auraroots.in/",
+            "name": "Aura Roots & Radiance",
+            "inLanguage": "en-IN",
+            "publisher": {
+                "@id": "https://auraroots.in/#business"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://auraroots.in/radiance#webpage",
+            "url": "https://auraroots.in/radiance",
+            "name": "Cosmetology & Skin Treatments Kerala | Aura Radiance",
+            "description": "Advanced aesthetics in Mavelikkara: PRP, GFC and exosome therapy, laser hair reduction, chemical peels, microneedling and pigmentation care, Ayurveda-informed.",
+            "isPartOf": {
+                "@id": "https://auraroots.in/#website"
+            },
+            "inLanguage": "en-IN",
+            "about": {
+                "@id": "https://auraroots.in/#business"
+            },
+            "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://auraroots.in/assets/opengraph/preview.png"
+            },
+            "breadcrumb": {
+                "@id": "https://auraroots.in/radiance#breadcrumb"
+            },
+            "mainEntity": {
+                "@id": "https://auraroots.in/radiance#service"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://auraroots.in/radiance#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://auraroots.in/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Advanced Cosmetology",
+                    "item": "https://auraroots.in/radiance"
+                }
+            ]
+        },
+        {
+            "@type": "Service",
+            "@id": "https://auraroots.in/radiance#service",
+            "name": "Advanced Cosmetology & Skin Care | Aura Radiance",
+            "description": "Advanced aesthetics in Mavelikkara: PRP, GFC and exosome therapy, laser hair reduction, chemical peels, microneedling and pigmentation care, Ayurveda-informed.",
+            "serviceType": "Ayurveda and cosmetology treatments",
+            "provider": {
+                "@id": "https://auraroots.in/#business"
+            },
+            "areaServed": {
+                "@type": "AdministrativeArea",
+                "name": "Alappuzha District, Kerala"
+            },
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Advanced Cosmetology & Skin Care | Aura Radiance",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "PRP (Face & Hair)"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "GFC (Face & Hair)"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Exosome Therapy (Hair)"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Chemical Peel"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Dandruff Peel"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Laser Hair Reduction (Diode Laser)"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Acne & Acne Scars Treatment"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "RF Skin Tightening"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Laser Toning"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Tattoo Removal"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Microneedling"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Microdermabrasion"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "LED Light Therapy"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Dermaplaning"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Skin Tag Removal (RF Cautery)"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Freckle Treatment"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Melasma Treatment"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalProcedure",
+                            "name": "Hyperpigmentation Treatment"
+                        }
+                    }
+                ]
+            },
+            "offers": [
+                {
+                    "@type": "Offer",
+                    "name": "Carbon Peel",
+                    "price": "3000",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/radiance#offers"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Dandruff Peel",
+                    "price": "3500",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/radiance#offers"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Hydra Facial",
+                    "price": "3500",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/radiance#offers"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "PRP + Microneedling (Face)",
+                    "price": "4000",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/radiance#offers"
+                }
+            ]
+        }
+    ]
+}
     </script>
 
     <style>

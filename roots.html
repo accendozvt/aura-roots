@@ -44,41 +44,230 @@
 
     <link rel="stylesheet" href="assets/css/main.css">
 
-    <!-- Breadcrumb -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://auraroots.in/" },
-            { "@type": "ListItem", "position": 2, "name": "Ayurveda Treatments", "item": "https://auraroots.in/roots" }
-        ]
-    }
-    </script>
-
-    <!-- Service catalog -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Ayurveda Treatments at Aura Roots & Radiance",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "item": { "@type": "MedicalTherapy", "name": "Full Body Abhyangam", "description": "Ancient Ayurvedic therapy involving rhythmic full-body massage with warm, dosha-specific herbal oils." }},
-            { "@type": "ListItem", "position": 2, "item": { "@type": "MedicalTherapy", "name": "Abhyangam (Local)", "description": "Focused warm herbal oil massage of a specific body region using classical Ayurvedic technique." }},
-            { "@type": "ListItem", "position": 3, "item": { "@type": "MedicalTherapy", "name": "Full Body Dhara", "description": "Warm medicated liquids , herbal oils, milk, or buttermilk , poured over the entire body in a steady, rhythmic stream." }},
-            { "@type": "ListItem", "position": 4, "item": { "@type": "MedicalTherapy", "name": "Dhara (Local)", "description": "Continuous, steady stream of warm medicated liquid poured over a targeted area of the body." }},
-            { "@type": "ListItem", "position": 5, "item": { "@type": "MedicalTherapy", "name": "Shirodhara", "description": "Continuous stream of warm medicated oil poured onto the forehead to calm the nervous system." }},
-            { "@type": "ListItem", "position": 6, "item": { "@type": "MedicalTherapy", "name": "Shiro Abhyangam", "description": "Focused warm oil massage of head, scalp, neck, and shoulders." }},
-            { "@type": "ListItem", "position": 7, "item": { "@type": "MedicalTherapy", "name": "Udwarthanam", "description": "Traditional Ayurvedic deep-tissue massage using dry or oil-mixed herbal powders." }},
-            { "@type": "ListItem", "position": 8, "item": { "@type": "MedicalTherapy", "name": "Steam Therapy", "description": "Herbal steam therapy (Swedana) that opens channels, relaxes muscles, and flushes released toxins." }},
-            { "@type": "ListItem", "position": 9, "item": { "@type": "MedicalTherapy", "name": "Thalapothichil", "description": "Kerala scalp treatment using thick medicated herbal paste applied densely over the scalp." }},
-            { "@type": "ListItem", "position": 10, "item": { "@type": "MedicalTherapy", "name": "Nasyam", "description": "Ayurvedic therapy administering medicated oils, powders, or herbal juices into the nostrils." }},
-            { "@type": "ListItem", "position": 11, "item": { "@type": "MedicalTherapy", "name": "Ilakizhi", "description": "Fresh leaf bolus therapy for arthritis, joint pain, and inflammation." }},
-            { "@type": "ListItem", "position": 12, "item": { "@type": "MedicalTherapy", "name": "Podikizhi", "description": "Herbal powder bolus therapy for chronic Vata conditions." }},
-            { "@type": "ListItem", "position": 13, "item": { "@type": "MedicalTherapy", "name": "Narangakizhi", "description": "Lemon and herb bolus therapy for rheumatic conditions and muscle recovery." }},
-            { "@type": "ListItem", "position": 14, "item": { "@type": "MedicalTherapy", "name": "Njavarakizhi", "description": "Medicated rice bolus therapy for deep tissue nourishment and rejuvenation." }}
-        ]
-    }
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebSite",
+            "@id": "https://auraroots.in/#website",
+            "url": "https://auraroots.in/",
+            "name": "Aura Roots & Radiance",
+            "inLanguage": "en-IN",
+            "publisher": {
+                "@id": "https://auraroots.in/#business"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://auraroots.in/roots#webpage",
+            "url": "https://auraroots.in/roots",
+            "name": "Ayurveda Treatments in Mavelikkara, Kerala | Aura Roots",
+            "description": "Classical Kerala therapies: Abhyangam, Shirodhara, Dhara, Udwarthanam, Kizhi, Nasyam and steam therapy, each prescribed after a full Prakriti assessment.",
+            "isPartOf": {
+                "@id": "https://auraroots.in/#website"
+            },
+            "inLanguage": "en-IN",
+            "about": {
+                "@id": "https://auraroots.in/#business"
+            },
+            "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://auraroots.in/assets/opengraph/preview.png"
+            },
+            "breadcrumb": {
+                "@id": "https://auraroots.in/roots#breadcrumb"
+            },
+            "mainEntity": {
+                "@id": "https://auraroots.in/roots#service"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://auraroots.in/roots#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://auraroots.in/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Ayurveda Treatments",
+                    "item": "https://auraroots.in/roots"
+                }
+            ]
+        },
+        {
+            "@type": "Service",
+            "@id": "https://auraroots.in/roots#service",
+            "name": "Ayurveda Treatments | Aura Roots & Radiance",
+            "description": "Classical Kerala therapies: Abhyangam, Shirodhara, Dhara, Udwarthanam, Kizhi, Nasyam and steam therapy, each prescribed after a full Prakriti assessment.",
+            "serviceType": "Ayurveda and cosmetology treatments",
+            "provider": {
+                "@id": "https://auraroots.in/#business"
+            },
+            "areaServed": {
+                "@type": "AdministrativeArea",
+                "name": "Alappuzha District, Kerala"
+            },
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Ayurveda Treatments | Aura Roots & Radiance",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Full Body Abhyangam",
+                            "description": "Ancient Ayurvedic therapy involving rhythmic full-body massage with warm, dosha-specific herbal oils."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Abhyangam (Local)",
+                            "description": "Focused warm herbal oil massage of a specific body region using classical Ayurvedic technique."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Full Body Dhara",
+                            "description": "Warm medicated liquids , herbal oils, milk, or buttermilk , poured over the entire body in a steady, rhythmic stream."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Dhara (Local)",
+                            "description": "Continuous, steady stream of warm medicated liquid poured over a targeted area of the body."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Shirodhara",
+                            "description": "Continuous stream of warm medicated oil poured onto the forehead to calm the nervous system."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Shiro Abhyangam",
+                            "description": "Focused warm oil massage of head, scalp, neck, and shoulders."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Udwarthanam",
+                            "description": "Traditional Ayurvedic deep-tissue massage using dry or oil-mixed herbal powders."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Steam Therapy",
+                            "description": "Herbal steam therapy (Swedana) that opens channels, relaxes muscles, and flushes released toxins."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Thalapothichil",
+                            "description": "Kerala scalp treatment using thick medicated herbal paste applied densely over the scalp."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Nasyam",
+                            "description": "Ayurvedic therapy administering medicated oils, powders, or herbal juices into the nostrils."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Ilakizhi",
+                            "description": "Fresh leaf bolus therapy for arthritis, joint pain, and inflammation."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Podikizhi",
+                            "description": "Herbal powder bolus therapy for chronic Vata conditions."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Narangakizhi",
+                            "description": "Lemon and herb bolus therapy for rheumatic conditions and muscle recovery."
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "MedicalTherapy",
+                            "name": "Njavarakizhi",
+                            "description": "Medicated rice bolus therapy for deep tissue nourishment and rejuvenation."
+                        }
+                    }
+                ]
+            },
+            "offers": [
+                {
+                    "@type": "Offer",
+                    "name": "Dandruff Treatment",
+                    "price": "1500",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/roots#offers"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Ayurvedic Hair Spa",
+                    "price": "1500",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/roots#offers"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "One Day Rejuvenation",
+                    "price": "4500",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/roots#offers"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Ayurvedic Facial",
+                    "price": "1500",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/InStock",
+                    "url": "https://auraroots.in/roots#offers"
+                }
+            ]
+        }
+    ]
+}
     </script>
 
     <style>
