@@ -388,8 +388,16 @@
         width: 0.625rem; height: 0.625rem; border-radius: 50%;
         background: rgba(255,255,255,0.5); opacity: 0.5; border: none; padding: 0;
         cursor: pointer; transition: all 0.3s ease;
+        position: relative;
     }
     .hero-mob-dots button.active { background: #f4c151; opacity: 1; }
+    /* Expand the touch target to 24x24 without changing the visual dot size */
+    .hero-mob-dots button::after {
+        content: ''; position: absolute; top: 50%; left: 50%;
+        transform: translate(-50%, -50%);
+        width: 24px; height: 24px; border-radius: 50%;
+    }
+    .hero-mob-dots { gap: 1rem; }
     .diff-icon .mi { font-size: 1.4rem; color: #f4c151; }
     .phil-pillar-icon .mi { font-size: 1.1rem; }
     .phil-pillar-icon.green .mi { color: white; }
@@ -587,7 +595,7 @@
     }
     .number-big.green { color: #566b30; }
     .number-big.gold  { color: #f4c151; }
-    .number-label { font-size: 0.55rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: rgba(45,51,40,0.4); }
+    .number-label { font-size: 0.55rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: rgba(45,51,40,0.72); }
 
     /* ========================================================
        5. SIGNATURE TREATMENTS (BENTO)
@@ -838,7 +846,7 @@
     .testimonial-avatar .mi { color: #566b30; font-size: 1rem; }
     .testimonial-meta { text-align: left; }
     .testimonial-name { font-size: 0.75rem; font-weight: 700; color: #1a2015; display: block; line-height: 1.2; }
-    .testimonial-role { font-size: 0.58rem; font-weight: 600; color: rgba(45,51,40,0.4); text-transform: uppercase; letter-spacing: 0.1em; }
+    .testimonial-role { font-size: 0.58rem; font-weight: 600; color: rgba(45,51,40,0.72); text-transform: uppercase; letter-spacing: 0.1em; }
     .testimonial-dots { display: flex; justify-content: center; gap: 0.4rem; margin-top: 2rem; }
     .testimonial-dots span { width: 6px; height: 6px; border-radius: 50%; background: rgba(86,107,48,0.15); }
     .testimonial-dots span.active { background: #566b30; }
@@ -903,9 +911,9 @@
         flex-shrink: 0;
     }
     .location-item-icon .mi { color: #566b30; font-size: 0.9rem; }
-    .location-item-label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: rgba(45,51,40,0.35); display: block; margin-bottom: 0.15rem; }
+    .location-item-label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: rgba(45,51,40,0.75); display: block; margin-bottom: 0.15rem; }
     .location-item-primary { font-family: 'Aurora', 'Cormorant Garamond', serif; font-size: 1rem; color: #1a2015; }
-    .location-item-sub { font-size: 0.75rem; font-weight: 600; color: rgba(45,51,40,0.45); display: block; }
+    .location-item-sub { font-size: 0.75rem; font-weight: 600; color: rgba(45,51,40,0.75); display: block; }
     .location-buttons { margin-top: 2rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
     .btn-whatsapp {
         display: inline-flex; align-items: center; gap: 0.35rem;
@@ -1186,9 +1194,9 @@ body.inner-page .nav-logo-scrolled { display:block; }
             </div>
 
             <div class="hero-mob-dots" role="tablist" aria-label="Hero slides">
-                <button class="active" data-target="0" aria-label="Slide 1"></button>
-                <button data-target="1" aria-label="Slide 2"></button>
-                <button data-target="2" aria-label="Slide 3"></button>
+                <button class="active" data-target="0" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+                <button data-target="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+                <button data-target="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
             </div>
         </div>
     </section>

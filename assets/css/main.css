@@ -24,6 +24,11 @@
 }
 
 /* ===== RESET & BASE ===== */
+/* <picture> must not participate in layout: the responsive sources were
+   added inside existing wrappers whose CSS sizes the <img> directly
+   (aspect-ratio boxes, height:100%, direct-child selectors). */
+picture { display: contents; }
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -491,7 +496,7 @@ main { padding-top: 0; }
     text-align: center;
 }
 .gallery-hero h1 { margin-bottom: 0.6rem; }
-.gallery-hero p { color: rgba(45,51,40,0.65); max-width: 540px; margin: 0 auto; }
+.gallery-hero p { color: rgba(45,51,40,0.75); max-width: 540px; margin: 0 auto; }
 
 /* ── Filter bar ── */
 .gallery-filters {
@@ -626,3 +631,94 @@ main { padding-top: 0; }
 .gallery-lightbox-prev { left: 1rem; }
 .gallery-lightbox-next { right: 1rem; }
 .page-section { padding: 5rem 1rem; }
+
+/* ============================================================
+   ACCESSIBLE COLOUR OVERRIDES (WCAG 2.1 AA)
+   Brand gold #f4c151 scores only 1.59:1 on the cream background and
+   1.67:1 on white, so it fails AA for small text. A darker gold from
+   the same family is used for small text on LIGHT surfaces; the bright
+   brand gold is retained for decorative rules, dots, borders and for
+   text on DARK surfaces, where it already scores ~10:1.
+   ============================================================ */
+:root { --gold-text: #856410; --muted-text: #6b6f68; }
+
+.hero-eyebrow .txt,
+.ornament .txt,
+.treatment-head.gold .eyebrow .txt,
+.sec-head.gold .eyebrow .txt,
+.sec-head-left.gold .eyebrow .txt,
+.sec-head-center.gold .eyebrow .txt,
+.therapy-tag,
+.sub-tag,
+.offering-tag,
+.doctor-role,
+.promise-eyebrow,
+.mf-card .tag,
+.ayur-card .tag,
+.svc-card .sub-tag,
+.img-card .sub-tag,
+.panel-eyebrow-text,
+.kizhi-img-label,
+.bento-tag { color: var(--gold-text) !important; }
+
+/* Dark surfaces: restore the bright brand gold (contrast ~10:1 there) */
+.dark-section .txt, .dark-head .txt,
+.section-dark .txt, .section-dark .sub-tag, .section-dark .tag,
+.section.dark .txt, .section.dark .tag,
+.cta-section .txt, .cta-sec .txt, .cta-label, .cta-inner .tag,
+.quote-banner .txt,
+.site-footer .txt, .site-footer .ornament .txt,
+.panel .panel-eyebrow-text,
+.bento-card .bento-tag,
+.kizhi-img .kizhi-img-label,
+.wellness-eyebrow .txt,
+.ayur-card .tag,
+.dark-card .sub-tag,
+.round-icon.gold,
+.icon-dark,
+.offers-bonus svg { color: #f4c151 !important; }
+
+/* Muted body greys: 3.28:1 and 3.69:1 previously, now >= 4.8:1 */
+.form-note { color: var(--muted-text) !important; }
+
+/* Catch-all: brand gold as TEXT on light surfaces (small and large). */
+.offerings-eyebrow .txt,
+.difference-eyebrow .txt,
+.mob-eyebrow .txt,
+.number-big.gold,
+.offer-save,
+.therapy-pill,
+[class*="-eyebrow"] .txt { color: var(--gold-text) !important; }
+
+/* Dark containers keep the bright brand gold (~10:1 there). */
+.dark-section [class*="-eyebrow"] .txt, .dark-section .txt,
+.section-dark [class*="-eyebrow"] .txt, .section-dark .txt,
+.section.dark [class*="-eyebrow"] .txt, .section.dark .txt,
+.cta-section [class*="-eyebrow"] .txt, .cta-sec [class*="-eyebrow"] .txt,
+.site-footer [class*="-eyebrow"] .txt,
+.wellness-banner [class*="-eyebrow"] .txt, .wellness-eyebrow .txt,
+.hero-split .mob-eyebrow .txt, .panel .mob-eyebrow .txt,
+.quote-banner .txt { color: #f4c151 !important; }
+
+/* The gold "SAVE" pill sits on solid gold: use near-black ink for 4.5:1+. */
+.offer-save { color: #1a2015 !important; background: #f4c151; }
+
+/* The hero/portrait wrappers are shrink-to-fit grid items whose only
+   in-flow content is an img sized width:100%. With <picture> flattened by
+   display:contents that becomes circular and the item collapses to 0.
+   An explicit width makes the chain definite; max-width still caps them. */
+.about-hero-img, .hero-roots-img, .hero-rad-img, .mf-hero-img,
+.contact-hero-img, .why-img, .why-aura-img, .story-img, .phil-img,
+.doctor-2col-img { width: 100%; }
+
+/* Gold monogram badges sit on a 12% gold tint over white: darken the ink. */
+.therapy-icon.gold span, .icon.gold span, .round-icon.gold,
+.location-eyebrow .txt, .cta-eyebrow .txt { color: var(--gold-text) !important; }
+
+/* ...but keep the bright gold where those badges sit on a dark surface. */
+.section-dark .round-icon.gold, .section.dark .icon-dark,
+.dark-section .therapy-icon.gold span,
+.cta-section .cta-eyebrow .txt, .cta-sec .cta-eyebrow .txt { color: #f4c151 !important; }
+
+/* These two section eyebrows sit on WHITE and are brand green by design. */
+.signature-eyebrow .txt, .journey-eyebrow .txt { color: #566b30 !important; }
