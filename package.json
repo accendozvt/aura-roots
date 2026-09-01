@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "lighthouse": "^12.8.2",
+    "serve": "^14.2.6"
+  }
+}

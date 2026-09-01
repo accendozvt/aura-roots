@@ -10,3 +10,10 @@ desktop.ini
 # Editor
 .vscode/
 *.swp
+
+# Tooling
+node_modules/
+package-lock.json
+seo-audit/*.log
+seo-audit/baseline/*.json
+seo-audit/final/*.json
