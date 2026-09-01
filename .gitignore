@@ -17,3 +17,5 @@ package-lock.json
 seo-audit/*.log
 seo-audit/baseline/*.json
 seo-audit/final/*.json
+seo-audit/*.png
+seo-audit/msg.txt

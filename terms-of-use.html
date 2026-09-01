@@ -40,11 +40,8 @@
     <meta name="twitter:image" content="https://auraroots.in/assets/opengraph/preview.png">
     <meta name="twitter:image:alt" content="Aura Roots &amp; Radiance terms of use">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600&family=Nunito:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Gotham-Light.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff" href="/assets/fonts/Aurora-gx4V6.woff" crossorigin>
     <link rel="stylesheet" href="assets/css/main.css">
 
     <script type="application/ld+json">
@@ -191,7 +188,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 <nav id="aura-navbar" role="navigation" aria-label="Primary navigation">
     <div class="nav-inner">
         <a class="nav-logo-link" href="./" aria-label="Aura Roots &amp; Radiance home">
-            <img class="nav-logo" src="assets/images/logo-header.svg" alt="Aura Roots &amp; Radiance">
+            <img class="nav-logo" src="assets/images/logo-header.svg" alt="Aura Roots &amp; Radiance" width="528" height="250">
         </a>
         <ul class="nav-links" role="list">
             <li><a href="about">About Us</a></li>
@@ -394,7 +391,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 </footer>
 
 <script>(function(){var y=document.getElementById("aura-year");if(y)y.textContent=new Date().getFullYear();})();</script>
-<script src="assets/js/main.js"></script>
+<script src="/assets/js/main.js" defer></script>
 
 </body>
 </html>

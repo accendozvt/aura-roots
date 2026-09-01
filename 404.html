@@ -16,9 +16,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Gotham-Light.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff" href="/assets/fonts/Aurora-gx4V6.woff" crossorigin>
     <link rel="stylesheet" href="/assets/css/main.css">
 
     <style>
@@ -113,7 +112,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 <nav id="aura-navbar" role="navigation" aria-label="Primary navigation">
     <div class="nav-inner">
         <a class="nav-logo-link" href="./" aria-label="Aura Roots &amp; Radiance home">
-            <img class="nav-logo" src="/assets/images/logo-header.svg" alt="Aura Roots &amp; Radiance">
+            <img class="nav-logo" src="/assets/images/logo-header.svg" alt="Aura Roots &amp; Radiance" width="528" height="250">
         </a>
         <ul class="nav-links" role="list">
             <li><a href="/about">About Us</a></li>
@@ -232,7 +231,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 </footer>
 
 <script>(function(){var y=document.getElementById("aura-year");if(y)y.textContent=new Date().getFullYear();})();</script>
-<script src="/assets/js/main.js"></script>
+<script src="/assets/js/main.js" defer></script>
 
 </body>
 </html>
