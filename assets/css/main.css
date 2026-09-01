@@ -8,7 +8,8 @@
    (300-800 range) so the decorative letterforms are never synthetically bolded. */
 @font-face {
     font-family: 'Aurora';
-    src: url('../fonts/Aurora-gx4V6.woff') format('woff');
+    src: url('../fonts/Aurora-gx4V6.woff2') format('woff2'),
+         url('../fonts/Aurora-gx4V6.woff') format('woff');
     font-weight: 300 800;
     font-style: normal;
     font-display: swap;
@@ -722,3 +723,25 @@ main { padding-top: 0; }
 
 /* These two section eyebrows sit on WHITE and are brand green by design. */
 .signature-eyebrow .txt, .journey-eyebrow .txt { color: #566b30 !important; }
+
+/* The navbar background is already 97% opaque, so the backdrop blur is
+   nearly invisible but forces continuous re-compositing of everything
+   behind a fixed element. Drop it where the CPU is weakest; the large
+   decorative blur discs are also cheaper at a smaller radius on mobile. */
+@media (max-width: 767px) {
+    #aura-navbar,
+    #aura-navbar.nav-scrolled,
+    body.inner-page #aura-navbar {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+    }
+    .hero-roots::before, .hero-roots::after,
+    .hero-rad::before, .hero-rad::after,
+    .mf-hero::before, .mf-hero::after,
+    .about-hero::before, .about-hero::after,
+    .contact-hero::before, .contact-hero::after,
+    .gallery-hero::before, .gallery-hero::after,
+    .offers-section::before {
+        filter: blur(40px);
+    }
+}
