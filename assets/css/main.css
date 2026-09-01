@@ -765,3 +765,19 @@ body:not(.inner-page) .location-sec {
     content-visibility: auto;
     contain-intrinsic-size: auto 900px;
 }
+
+/* Same deferral for inner pages, restricted to sections that sit BELOW that
+   page's anchor target so an anchor jump is never computed across a
+   placeholder. about has no in-page anchors, so everything after its hero
+   qualifies; roots and radiance only defer what follows #offers. */
+.about-page .stats-section,
+.about-page .why-section,
+.about-page .doctors-section,
+.about-page .promise-section,
+.roots-page .dark-section,
+.roots-page .cta-section,
+.radiance-page .section-gray,
+.radiance-page .cta-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 800px;
+}
