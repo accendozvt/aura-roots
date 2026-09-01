@@ -19,3 +19,6 @@ seo-audit/baseline/*.json
 seo-audit/final/*.json
 seo-audit/*.png
 seo-audit/msg.txt
+seo-audit/final-run.log
+seo-audit/htmlvalidate.json
+seo-audit/*.jsonl

@@ -1,0 +1,104 @@
+{
+ "about-desktop": [
+  74,
+  95,
+  96,
+  100
+ ],
+ "about-mobile": [
+  72,
+  94,
+  96,
+  100
+ ],
+ "contact-desktop": [
+  97,
+  92,
+  96,
+  100
+ ],
+ "contact-mobile": [
+  67,
+  92,
+  96,
+  100
+ ],
+ "gallery-desktop": [
+  62,
+  99,
+  96,
+  100
+ ],
+ "gallery-mobile": [
+  97,
+  98,
+  96,
+  100
+ ],
+ "home-desktop": [
+  74,
+  95,
+  96,
+  100
+ ],
+ "home-mobile": [
+  98,
+  86,
+  96,
+  100
+ ],
+ "medifacial-desktop": [
+  81,
+  95,
+  96,
+  100
+ ],
+ "medifacial-mobile": [
+  72,
+  94,
+  96,
+  100
+ ],
+ "privacy-desktop": [
+  91,
+  95,
+  96,
+  100
+ ],
+ "privacy-mobile": [
+  97,
+  95,
+  96,
+  100
+ ],
+ "radiance-mobile": [
+  68,
+  94,
+  96,
+  100
+ ],
+ "roots-desktop": [
+  76,
+  95,
+  96,
+  100
+ ],
+ "roots-mobile": [
+  68,
+  94,
+  96,
+  100
+ ],
+ "terms-desktop": [
+  99,
+  95,
+  96,
+  100
+ ],
+ "terms-mobile": [
+  98,
+  95,
+  96,
+  100
+ ]
+}
