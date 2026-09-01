@@ -746,3 +746,22 @@ main { padding-top: 0; }
         filter: blur(40px);
     }
 }
+
+/* Skip rendering work for sections that start below the fold. The browser
+   still parses them and they remain findable/linkable, but style, layout
+   and paint are deferred until they approach the viewport. contain-intrinsic-size
+   reserves a placeholder box so this cannot introduce layout shift. */
+/* Home page only. Pages with in-page anchor targets (#offers on roots and
+   radiance, #booking-form on contact) are excluded: the reserved placeholder
+   height differs from the real height, so an anchor jump computed before those
+   sections render lands in blank space. */
+body:not(.inner-page) .numbers-sec,
+body:not(.inner-page) .difference-sec,
+body:not(.inner-page) .signature-sec,
+body:not(.inner-page) .journey-sec,
+body:not(.inner-page) .cta-sec,
+body:not(.inner-page) .testimonial-sec,
+body:not(.inner-page) .location-sec {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+}
