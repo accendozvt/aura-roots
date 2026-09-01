@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en-IN">
 <head>
     <meta charset="utf-8">
@@ -176,7 +176,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
             <li><a href="gallery">Gallery</a></li>
             <li><a href="contact" class="btn-book-nav">Book Consultation</a></li>
         </ul>
-        <button id="aura-hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="aura-mobile-drawer">
+        <button type="button" id="aura-hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="aura-mobile-drawer">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
         </button>
     </div>
@@ -188,7 +188,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
     <div class="drawer-panel">
         <div class="drawer-header">
             <img src="assets/images/logo-main.svg" alt="Aura logo" width="44" height="54">
-            <button id="aura-drawer-close" class="drawer-close" aria-label="Close menu">
+            <button type="button" id="aura-drawer-close" class="drawer-close" aria-label="Close menu">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
             </button>
         </div>
@@ -225,11 +225,11 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 
                 <!-- Filter buttons -->
                 <div class="gallery-filters" role="group" aria-label="Filter gallery by category">
-                    <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
-                    <button class="gallery-filter-btn" data-filter="exterior">Clinic Exterior</button>
-                    <button class="gallery-filter-btn" data-filter="interior">Clinic Interior</button>
-                    <button class="gallery-filter-btn" data-filter="procedure">Consultation &amp; Procedure</button>
-                    <button class="gallery-filter-btn" data-filter="others">Others</button>
+                    <button type="button" class="gallery-filter-btn active" data-filter="all">All Photos</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="exterior">Clinic Exterior</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="interior">Clinic Interior</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="procedure">Consultation &amp; Procedure</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="others">Others</button>
                 </div>
 
                 <!--
@@ -443,10 +443,10 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
 
     <!-- ============ LIGHTBOX ============ -->
     <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox">
-        <button class="gallery-lightbox-close" id="galleryLbClose" aria-label="Close">&#x2715;</button>
-        <button class="gallery-lightbox-nav gallery-lightbox-prev" id="galleryLbPrev" aria-label="Previous photo">&#8592;</button>
-        <img class="gallery-lightbox-img" id="galleryLbImg" src="" alt="" width="1440" height="960">
-        <button class="gallery-lightbox-nav gallery-lightbox-next" id="galleryLbNext" aria-label="Next photo">&#8594;</button>
+        <button type="button" class="gallery-lightbox-close" id="galleryLbClose" aria-label="Close">&#x2715;</button>
+        <button type="button" class="gallery-lightbox-nav gallery-lightbox-prev" id="galleryLbPrev" aria-label="Previous photo">&#8592;</button>
+        <img class="gallery-lightbox-img" id="galleryLbImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="" width="1440" height="960">
+        <button type="button" class="gallery-lightbox-nav gallery-lightbox-next" id="galleryLbNext" aria-label="Next photo">&#8594;</button>
     </div>
 
     <footer class="site-footer" role="contentinfo">
@@ -561,7 +561,7 @@ body.inner-page #aura-navbar .nav-logo { height:2.8rem; }
         function closeLightbox() {
             lightbox.classList.remove('open');
             document.body.style.overflow = '';
-            lbImg.src = '';
+            lbImg.removeAttribute('src');
         }
 
         items.forEach(function (item) {
